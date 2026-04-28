@@ -6,6 +6,7 @@
 - 🔬 Research Assistant at **AGI Lab, Westlake University**, advised by Prof. [Chi Zhang](https://icoz69.github.io/)
 - 🌐 Remote Research Intern at **NLP Lab, UC Merced**, advised by Prof. [Yiwei Wang](https://wangywust.github.io/)
 - 🤖 Research interests: **Multimodal LLMs/dLLMs**, **Reinforcement Learning**, **dLLM/LLM Agents**
+- ⚡ **Vibe Coder** — 100M+ tokens per month.
 
 ## Hobbies
 - 🎤 Big fan of **JJ Lin** (林俊杰) and **Joker Xue** (薛之谦) — and I can sing way more than just their songs at KTV.
@@ -35,6 +36,7 @@
 
 - 📮 Email: [boyanhan02@gmail.com](mailto:boyanhan02@gmail.com)
 - 🌐 Homepage: [burgerio-823.github.io](https://burgerio-823.github.io)
+
 - 💻 GitHub: [@burgerIO-823](https://github.com/burgerIO-823)
 - 💼 LinkedIn: [linkedin.com/in/hanboyan](https://www.linkedin.com/in/hanboyan)
 
