@@ -29,7 +29,7 @@
   *ACL 2026* (Findings) — [Code](https://github.com/jwj1342/Jumping-Across-Joins)
 
 - **Learning When to Parallelize: Structure-Aware RL for Logical Reasoning in Diffusion LLMs**
-  Boyan Han, Yiwei Wang, Xin Wang, Yuxuan Song, Kai Chen, Chi Zhang
+  Boyan Han, Yiwei Wang, Xuechen Wang, Yi Song, Keyu Chen, Chi Zhang
   *Submitted*
 
 ## Contact
